@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Birthdays for Android</title>
+<meta name="description" content="A simple Android app for remembering birthdays. No account, no ads, no internet permission.">
+<meta property="og:title" content="Birthdays for Android">
+<meta property="og:image" content="https://schooicodes.github.io/birthdays/img/icon.png">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka.ttf);font-weight:300 700;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.ttf);font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1f0a15);--ink:light-dark(#3a0a22,#ffeaf2);--dim:light-dark(#7a4560,#dda9c1);--ice:light-dark(#ffb3d1,#8c1f52);--soft:light-dark(#ffedf4,#351426);--red:light-dark(#d4194b,#ff7fa8);--on:light-dark(#fff,#3a0a22)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fredoka,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,64px)}h2{font-size:clamp(28px,4vw,36px)}
+p{margin:0;max-width:62ch}a{color:var(--red)}img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:auto;padding-inline:max(20px,env(safe-area-inset-left))}
+header{background:var(--ice)}
+header .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:end;padding-top:56px}
+header .copy{align-self:center;display:grid;gap:20px;padding-bottom:48px}
+header p{font-size:19px}
+header .shot{height:440px;overflow:hidden;width:min(320px,100%);margin-inline:auto;border:8px solid #3a0a22;border-bottom:0;border-radius:40px 40px 0 0;background:#3a0a22}
+header .shot img{border-radius:32px 32px 0 0}
+.drip{display:block;width:100%;height:44px;fill:var(--ice)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:26px;font:600 16px Figtree,system-ui,sans-serif;text-decoration:none;background:var(--red);color:var(--on);border:0;cursor:pointer}
+.btn.alt{background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section{padding-block:40px}
+.get{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+ol{margin:16px 0 0;padding-left:1.3em;max-width:58ch}li{margin-block:8px;padding-left:4px}
+code{font:14px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.link{background:var(--soft);border-radius:18px;padding:16px 18px;margin-top:20px;display:grid;gap:12px;justify-items:start}
+.qr{background:#fff;padding:18px;border-radius:24px;width:220px;border:1px solid var(--soft)}
+.qr img{width:100%}figure{margin:0}figcaption{font-size:14px;color:var(--dim);margin-top:10px;text-align:center}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:24px}
+.shots img{border-radius:22px;border:1px solid var(--soft)}
+.dim{color:var(--dim)}
+footer{background:var(--soft);padding-block:32px}footer .row{gap:8px 24px}footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr;padding-top:40px;gap:0}header .copy{padding-bottom:32px}header .shot{height:340px}.get{grid-template-columns:1fr}.qr{display:none}.shots{grid-template-columns:1fr 1fr;gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="copy">
+<h1>Never miss a birthday</h1>
+<p>Birthdays shows who's next, on a list, a calendar and your home screen. No account, no ads, and no internet permission: everything stays on your phone.</p>
+<div class="row"><a class="btn" href="fdroidrepos://schooicodes.github.io/birthdays/fdroid/repo?fingerprint=5DECC1A1F6B919CE75338796A91665678AD3C819E7BB23AD14363D7C58D0F473">Add to F-Droid</a><a class="btn alt" href="fdroid/repo/io.github.schooicodes.birthdays_5.apk">Download the APK</a></div>
+<p class="dim" style="font-size:15px;color:inherit">Version 1.4, for Android 8 and later</p>
+</div>
+<div class="shot"><img src="img/people.webp" width="720" height="1560" alt="The app's list of people, with Maya Okafor turning 30 in 4 days"></div>
+</div></header>
+<svg class="drip" aria-hidden="true"><defs><pattern id="d" width="352" height="44" patternUnits="userSpaceOnUse"><path d="M0 0H352V7A7 7 0 0 0 338 7V20A15 15 0 0 1 308 20V7A7 7 0 0 0 294 7V29A15 15 0 0 1 264 29V7A7 7 0 0 0 250 7V14A15 15 0 0 1 220 14V7A7 7 0 0 0 206 7V26A15 15 0 0 1 176 26V7A7 7 0 0 0 162 7V17A15 15 0 0 1 132 17V7A7 7 0 0 0 118 7V28A15 15 0 0 1 88 28V7A7 7 0 0 0 74 7V13A15 15 0 0 1 44 13V7A7 7 0 0 0 30 7V22A15 15 0 0 1 0 22Z"/></pattern></defs><rect width="100%" height="44" fill="url(#d)"/></svg>
+<main class="wrap">
+<section class="get">
+<div>
+<h2>Get it with F-Droid</h2>
+<ol><li>Install <a href="https://f-droid.org">F-Droid</a>, or another app that reads its repositories.</li><li>On your phone, tap “Add to F-Droid” above. Or open F-Droid's repository settings, add a new one, and paste the link below.</li><li>Search for Birthdays and install it. Updates arrive the same way.</li></ol>
+<div class="link"><code id="url">https://schooicodes.github.io/birthdays/fdroid/repo?fingerprint=5DECC1A1F6B919CE75338796A91665678AD3C819E7BB23AD14363D7C58D0F473</code><button class="btn" id="copy">Copy link</button></div>
+</div>
+<figure class="qr"><img src="img/qr.svg" alt="QR code for the repository link"><figcaption style="color:#7a4560">Scan with F-Droid</figcaption></figure>
+</section>
+<section>
+<h2>What it looks like</h2>
+<div class="shots"><img src="img/calendar.webp" width="720" height="1560" loading="lazy" alt="Calendar month with birthdays marked in colour"><img src="img/details.webp" width="720" height="1560" loading="lazy" alt="One person's page, with gift ideas and notes"><img src="img/import.webp" width="720" height="1560" loading="lazy" alt="Choosing which contacts' birthdays to import"><img src="img/dark.webp" width="720" height="1560" loading="lazy" alt="The list in the dark theme"></div>
+<p class="dim" style="margin-top:14px;font-size:15px">The people shown are made up.</p>
+</section>
+</main>
+<footer><div class="wrap row"><a href="https://github.com/SchooiCodes/birthdays">Source code</a><a href="https://github.com/SchooiCodes/birthdays/issues">Report a problem</a><a href="https://github.com/SchooiCodes/birthdays/blob/main/LICENSE">Licence: GPL-3.0</a></div></footer>
+<script>
+document.getElementById('copy').onclick=async e=>{const b=e.target,u=document.getElementById('url');try{await navigator.clipboard.writeText(u.textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren(u);b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy link',2500)}
+</script>
+</body>
+</html>
