@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Birthdays</string>
+    <string name="widget_home_name">Today\'s birthdays</string>
+    <string name="widget_lock_name">Birthdays</string>
+    <string name="widget_description">See who has a birthday today, or who is next.</string>
+    <string name="widget_sample_title">Birthday today</string>
+    <string name="widget_sample_name">Maya</string>
+    <string name="widget_sample_detail">Turns 30</string>
+</resources>

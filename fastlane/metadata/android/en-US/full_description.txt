@@ -1,0 +1,15 @@
+A simple, good-looking way to remember birthdays. Everything stays on your phone: there are no accounts, no ads and no internet permission.
+
+<b>People</b>
+A scrolling list ordered by whose birthday is next, with a countdown and the age they're turning. The next person gets a cake with their new age as number candles. Keep gift ideas, notes and a phone number with each person, and search all of it.
+
+<b>Calendar</b>
+Swipe through the months and tap a day to see who it is, or to add someone on that date.
+
+<b>Widgets</b>
+A home screen card and a small lock screen tile, on phones that allow them, show today's birthdays or who is next.
+
+<b>Import and backup</b>
+Bring birthdays in from your contacts or calendar, and choose who to add before anything is saved. Save a backup file, and restore it on another phone.
+
+Contacts and calendar access are optional. The app asks only when you import from them.

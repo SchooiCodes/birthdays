@@ -1,0 +1,8 @@
+<resources>
+    <color name="window">#FFFFFF</color>
+    <color name="frosting">#FFB3D1</color>
+    <color name="widget">#FCFCFE</color>
+    <color name="widget_ink">#101012</color>
+    <color name="widget_dim">#6C6C72</color>
+    <color name="widget_accent">#E5427A</color>
+</resources>

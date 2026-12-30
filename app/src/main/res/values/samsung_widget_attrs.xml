@@ -1,0 +1,20 @@
+<resources>
+    <!--
+        What One UI reads to offer a widget in its lock screen row. Samsung hasn't documented these. They follow
+        community projects that copied Samsung's own widgets, and older and newer One UI versions use different names.
+        Sizes: 1 is tiny (1x1), 2 is small (2x1), 3 is both. Style 2 is monotone. Host 6 is the lock screen and always-on display.
+    -->
+    <attr name="targetHost" format="integer" />
+    <attr name="widgetStyle" format="integer" />
+    <attr name="widgetSize" format="integer" />
+    <attr name="lockWidgetSize" format="integer" />
+    <attr name="monotoneWidgetSize" format="integer" />
+    <attr name="initialLayoutTiny" format="reference" />
+    <attr name="initialLayoutSmall" format="reference" />
+    <attr name="previewLayoutTiny" format="reference" />
+    <attr name="previewLayoutSmall" format="reference" />
+    <attr name="monotoneInitialLayoutTiny" format="reference" />
+    <attr name="monotoneInitialLayoutSmall" format="reference" />
+    <attr name="monotonePreviewLayoutTiny" format="reference" />
+    <attr name="monotonePreviewLayoutSmall" format="reference" />
+</resources>

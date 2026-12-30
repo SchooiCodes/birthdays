@@ -1,0 +1,7 @@
+<resources>
+    <color name="window">#1F0A15</color>
+    <color name="widget">#1A1A1C</color>
+    <color name="widget_ink">#FAFAFC</color>
+    <color name="widget_dim">#A5A5AB</color>
+    <color name="widget_accent">#FF7FA8</color>
+</resources>
